@@ -121,11 +121,18 @@ open('txm.raw','wb').write(im4p.payload.output().data)
 "
 ```
 
+## Credits
+
+- [Duy Tran](https://github.com/duytranx) — TXM policy field research and patch offsets (device_type, skipTrustEvaluation, allowAnySignature, relaxProfileTrust, allowModifiedCodeAndUnrestrictDebug)
+- [vphone-cli](https://github.com/MatthewPierson/vphone-cli) — TXMPatcher architecture reference (trustcache bypass, selector bypass, get-task-allow)
+- [usbliter8](https://github.com/prdgmshift/usbliter8) by Paradigm Shift — A12/A13 BootROM exploit that makes this research possible
+
 ## Related
 
-- [usbliter8](https://github.com/prdgmshift/usbliter8) — A12/A13 BootROM exploit
+- [usbliter8](https://github.com/prdgmshift/usbliter8) — A12/A13 SecureROM exploit
 - [usbliter8-kernel-patchfinder](https://github.com/Leeksov/usbliter8-kernel-patchfinder) — Kernelcache patchfinder (20 targets)
 - [usbliter8-iboot-patchfinder](https://github.com/Leeksov/usbliter8-iboot-patchfinder) — iBoot patchfinder (image4 + CTRR)
+- [usbliter8-sptm-patchfinder](https://github.com/Leeksov/usbliter8-sptm-patchfinder) — SPTM patchfinder (CTRR lockdown bypass)
 
 For research purposes only.
 
